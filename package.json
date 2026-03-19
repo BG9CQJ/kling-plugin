@@ -1,0 +1,46 @@
+{
+  "name": "kling-plugin",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin for Kling AI video generation with JWT auth, smart inference, and full API support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rimraf dist",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint .",
+    "prepare": "npm run build",
+    "publish:local": "npm run build"
+  },
+  "keywords": [
+    "openclaw",
+    "kling",
+    "kling-ai",
+    "kling-video",
+    "video-generation",
+    "text-to-video",
+    "image-to-video",
+    "ai-video",
+    "plugin",
+    "typescript",
+    "jwt"
+  ],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/kling-plugin"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.5",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/node": "^22.10.0",
+    "rimraf": "^6.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
